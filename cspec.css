@@ -1,0 +1,171 @@
+body {
+    background-color: #121212; 
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.brand-name {
+    
+    font-size: 3rem;
+    font-weight: 900;
+    letter-spacing: -2px;
+    text-transform: uppercase;
+    background: linear-gradient(
+        to bottom,
+        #cfd1d3 0%,
+        #6d6e71 50%,
+        #ffffff 50%,
+        #939598 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(2px 3px 2px rgba(0,0,0,0.5));
+}
+
+.cspec-banner {
+    width: 100%;
+    text-align: left;
+    padding: 10px 40px;
+    background: #1a1a1a;
+    border-bottom: 2px solid #333;
+    margin-bottom: 30px;
+}
+
+.cspec-icon {
+    height: 90px;
+    vertical-align: middle;
+    margin-left: 1px;
+    margin-bottom: 10px;
+   
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+}
+
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px; 
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #aaaaaa;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+    color: #ffffff;
+}
+
+/* Style for the active/selected page */
+.main-nav a.active {
+    color: #ffffff;
+    border-bottom: 2px solid #cc0000;
+    padding-bottom: 5px;
+}
+
+/* Special button style for "Compare" */
+.compare-btn {
+    background: #333;
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid #444;
+}
+
+.compare-btn:hover {
+    background: #cc0000; /* Turns red on hover */
+    border-color: #ff0000;
+}
+table {
+    border-collapse: separate;
+    border-spacing: 20px;
+    border: none;
+    width: 95%;
+    max-width: 1200px;
+}
+
+
+td {
+    background: #1e1e1e;
+    border: 1px solid #333 !important;
+    border-radius: 12px;
+    padding: 20px !important;
+    vertical-align: top;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+td:hover {
+    transform: translateY(-5px);
+    border-color: #555 !important;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+
+.car-sample {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Keeps aspect ratio consistent */
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+
+h3 {
+    color: #ffffff;
+    border-left: 4px solid #cc0000; /* Racing red accent */
+    padding-left: 10px;
+    margin-top: 0;
+}
+
+strong {
+    color: #aaa;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    display: block;
+    margin-top: 15px;
+}
+
+ul {
+    padding-left: 18px;
+    margin: 10px 0;
+}
+
+li {
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    color: #ccc;
+}
+
+li strong {
+    display: inline;
+    color: #eee;
+    text-transform: none;
+    font-size: 0.9rem;
+}
+
+hr {
+    display: none; /* We used the banner border instead */
+}
